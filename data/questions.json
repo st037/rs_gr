@@ -1,0 +1,31 @@
+
+[
+  {
+    "id": "q001",
+    "question": "アリスの所属する組織の拠点はどこ？",
+    "expected_answer": "王都",
+    "category": "multi_hop",
+    "required_hops": 2
+  },
+  {
+    "id": "q002",
+    "question": "ボブとアリスはどんな関係？",
+    "expected_answer": "父親",
+    "category": "single_hop",
+    "required_hops": 1
+  },
+  {
+    "id": "q003",
+    "question": "アリスの好きな食べ物は？",
+    "expected_answer": "不明",
+    "category": "unanswerable",
+    "required_hops": null
+  },
+  {
+  "id": "q004",
+  "question": "アリスはどこへ向かった？",
+  "expected_answer": "北の森",
+  "category": "single_hop",
+  "required_hops": 1
+}
+]

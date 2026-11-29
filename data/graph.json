@@ -1,0 +1,60 @@
+{
+  "entities": [
+    {
+      "name": "アリス",
+      "type": "人物"
+    },
+    {
+      "name": "王国騎士団",
+      "type": "組織"
+    },
+    {
+      "name": "王都",
+      "type": "場所"
+    },
+    {
+      "name": "ボブ",
+      "type": "人物"
+    },
+    {
+      "name": "魔物",
+      "type": "生物"
+    },
+    {
+      "name": "北の森",
+      "type": "場所"
+    }
+  ],
+  "relations": [
+    {
+      "source": "アリス",
+      "target": "王国騎士団",
+      "relation": "所属している"
+    },
+    {
+      "source": "王国騎士団",
+      "target": "王都",
+      "relation": "拠点を置いている"
+    },
+    {
+      "source": "ボブ",
+      "target": "アリス",
+      "relation": "父親である"
+    },
+    {
+      "source": "ボブ",
+      "target": "王都",
+      "relation": "領主である"
+    },
+    {
+      "source": "アリス",
+      "target": "北の森",
+      "relation": "向かった"
+    },
+    {
+      "source": "アリス",
+      "target": "魔物",
+      "relation": "討伐する"
+    }
+  ]
+}
